@@ -1,0 +1,3 @@
+C1001|Kumar R|Domestic|12600
+C1002|Latha S|Domestic|8820
+C1003|Sri Ganesh Stores|Commercial|30550
